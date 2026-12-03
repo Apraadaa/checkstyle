@@ -123,6 +123,7 @@ public class CovariantEqualsCheck extends AbstractCheck {
             TokenTypes.CLASS_DEF,
             TokenTypes.LITERAL_NEW,
             TokenTypes.ENUM_DEF,
+            TokenTypes.ENUM_CONSTANT_DEF,
             TokenTypes.RECORD_DEF,
         };
     }

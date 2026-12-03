@@ -78,6 +78,17 @@ public class CovariantEqualsCheckTest extends AbstractModuleTestSupport {
     }
 
     @Test
+    public void testCovariantEqualsEnumConstant() throws Exception {
+        final String[] expected = {
+            "13:21: " + getCheckMessage(MSG_KEY),
+            "19:17: " + getCheckMessage(MSG_KEY),
+        };
+
+        verifyWithInlineConfigParser(
+                getPath("InputCovariantEqualsEnumConstant.java"), expected);
+    }
+
+    @Test
     public void testTokensNotNull() {
         final CovariantEqualsCheck check = new CovariantEqualsCheck();
         assertWithMessage("Acceptable tokens should not be null")
